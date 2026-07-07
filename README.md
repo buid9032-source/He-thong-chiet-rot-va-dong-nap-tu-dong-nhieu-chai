@@ -229,5 +229,5 @@ Mô hình có thể ứng dụng trong:
   - Giám sát SCADA WinCC
 ---
 ## Link 
-[🎥 Video Demo Sản Phẩm]([https://youtube.com/shorts/ThaLz9AZ7bE?feature=share](https://youtu.be/NhJ-a6_U5Ak)) <br>
-[📄File Code]([https://ejournal.ptti.web.id/index.php/jfsc/article/view/368](https://drive.google.com/drive/folders/1GN0AI1iumnqyT6bsJiWo8ALvXel9vfkX?usp=sharing))
+[🎥 Video Demo Sản Phẩm]([https://youtube.com/shorts/ThaLz9AZ7bE?feature=share]) <br>
+[📄File Code]((https://drive.google.com/drive/folders/1GN0AI1iumnqyT6bsJiWo8ALvXel9vfkX?usp=sharing))
