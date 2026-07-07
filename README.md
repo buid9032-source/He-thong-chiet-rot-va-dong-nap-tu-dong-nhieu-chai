@@ -230,6 +230,6 @@ Mô hình có thể ứng dụng trong:
 ---
 ## 🔗 Link
 
-- [🎥 Video Demo Sản Phẩm](https://youtube.com/shorts/ThaLz9AZ7bE?feature=share)
+- [🎥 Video Demo Sản Phẩm](https://youtu.be/NhJ-a6_U5Ak) <br>
 
 - [📄 File Code](https://drive.google.com/drive/folders/1GN0AI1iumnqyT6bsJiWo8ALvXel9vfkX?usp=sharing)
