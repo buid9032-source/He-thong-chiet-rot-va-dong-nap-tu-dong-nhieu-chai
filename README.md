@@ -228,6 +228,8 @@ Mô hình có thể ứng dụng trong:
   - Đồng bộ hệ thống tự động
   - Giám sát SCADA WinCC
 ---
-## Link 
-[🎥 Video Demo Sản Phẩm]([https://youtube.com/shorts/ThaLz9AZ7bE?feature=share]) <br>
-[📄File Code]((https://drive.google.com/drive/folders/1GN0AI1iumnqyT6bsJiWo8ALvXel9vfkX?usp=sharing))
+## 🔗 Link
+
+- [🎥 Video Demo Sản Phẩm](https://youtube.com/shorts/ThaLz9AZ7bE?feature=share)
+
+- [📄 File Code](https://drive.google.com/drive/folders/1GN0AI1iumnqyT6bsJiWo8ALvXel9vfkX?usp=sharing)
